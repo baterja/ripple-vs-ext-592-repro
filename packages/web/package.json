@@ -1,0 +1,9 @@
+{
+  "name": "@shisha/web",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "dependencies": {
+    "ripple": "^0.2.175"
+  }
+}

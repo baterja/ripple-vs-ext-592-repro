@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+
+onlyBuiltDependencies:
+  - bufferutil
+  - esbuild
+  - node-datachannel
+  - utf-8-validate
+  - utp-native
